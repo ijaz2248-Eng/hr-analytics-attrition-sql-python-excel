@@ -1,0 +1,22 @@
+data/raw/*.csv
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Raw data (do NOT upload)
+data/raw/*.csv
+
+# SQLite DB (optional: keep if you want reproducibility)
+# data/processed/*.db
+
+# Excel temp files
+~$*.xlsx

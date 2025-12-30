@@ -1,0 +1,4 @@
+department_name,headcount,leavers,attrition_rate
+Sales,446,92,0.2063
+Human Resources,63,12,0.1905
+Research & Development,961,133,0.1384

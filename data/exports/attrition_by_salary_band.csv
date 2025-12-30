@@ -1,0 +1,5 @@
+band_name,headcount,leavers,attrition_rate
+Low,369,108,0.2927
+Mid,366,52,0.1421
+High,367,39,0.1063
+Very High,368,38,0.1033
